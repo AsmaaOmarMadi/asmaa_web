@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Asmaa's Web Development Portfolio</title>
+  <meta name="description" content="Portfolio homepage showcasing latest projects, skills and contact." />
+  <link rel="stylesheet" href="dist/main.css">
+</head>
+<body>
+
+  <header class="header" id="header" role="banner">
+    <div class="header__inner container">
+      <div class="header__brand">
+        <a href="#" class="header__logo" aria-label="Home - Asmaa portfolio">Asmaa</a>
+      </div>
+
+      <nav class="nav" role="navigation" aria-label="Main Navigation">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle menu">
+          <span class="nav__hamburger"></span>
+        </button>
+
+        <ul class="nav__list" id="primary-menu">
+          <li class="nav__item"><a class="nav__link" href="#projects">Projects</a></li>
+          <li class="nav__item"><a class="nav__link" href="#skills">Skills</a></li>
+          <li class="nav__item"><a class="nav__link" href="#resume">Resume</a></li>
+          <li class="nav__item"><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="main" role="main">
+    <!-- Intro Banner -->
+    <section class="intro container" aria-labelledby="intro-heading">
+      <div class="intro__bg" aria-hidden="true"></div>
+      <div class="intro__content">
+        <div class="intro__media">
+          <img src="src/img/pexels-anastasiia-melnykova-158522451-11685870.jpg" alt="Headshot of Asmaa" class="intro__photo" />
+        </div>
+
+        <div class="intro__text">
+          <h1 id="intro-heading" class="intro__title">Asmaa's Web Development Portfolio</h1>
+          <p class="intro__blurb">
+            I’m a Frontend Developer specializing in building accessible, responsive websites.
+            I enjoy working with SCSS, JavaScript, and modern design systems to deliver clean,
+            user-friendly interfaces.
+          </p>
+
+          <div class="intro__ctas">
+            <a class="btn btn--primary" href="#projects">See Projects</a>
+            <a class="btn btn--secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest Projects -->
+    <section class="projects container" id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading" class="projects__heading">Latest Projects</h2>
+
+      <div class="projects__grid" role="list">
+        <article class="project-card" role="listitem" tabindex="0" aria-labelledby="p1-title">
+          <img class="project-card__img" src="src/img/carMart.webp" alt="Screenshot of CarMart project">
+          <div class="project-card__body">
+            <h3 id="p1-title" class="project-card__title">CarMart Project</h3>
+            <p class="project-card__desc">A car marketplace web app with advanced filtering and modern UI.</p>
+            <a class="project-card__link" href="#">View project</a>
+          </div>
+        </article>
+
+        <article class="project-card" role="listitem" tabindex="0" aria-labelledby="p2-title">
+          <img class="project-card__img" src="src/img/Quran Web App.jpeg" alt="Screenshot of Quran web app">
+          <div class="project-card__body">
+            <h3 id="p2-title" class="project-card__title">Quran Web App</h3>
+            <p class="project-card__desc">Interactive Quran reading platform with surah audio players for each reciter.</p>
+            <a class="project-card__link" href="#">View project</a>
+          </div>
+        </article>
+
+        <article class="project-card" role="listitem" tabindex="0" aria-labelledby="p3-title">
+          <img class="project-card__img" src="src/img/Portfolio Website.jpeg" alt="Screenshot of Portfolio website">
+          <div class="project-card__body">
+            <h3 id="p3-title" class="project-card__title">Portfolio Website</h3>
+            <p class="project-card__desc">Responsive portfolio built with SCSS, BEM, and accessibility best practices.</p>
+            <a class="project-card__link" href="#">View project</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="projects__more">
+        <a class="btn btn--primary btn--large" href="#all-projects">See all projects</a>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills container" id="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading" class="projects__heading">Skills</h2>
+      <ul>
+        <li><strong>Frontend:</strong> HTML, CSS, JavaScript, SCSS, React</li>
+        <li><strong>Design:</strong> Figma, UI/UX principles</li>
+        <li><strong>Tools:</strong> Git, GitHub, VS Code</li>
+      </ul>
+    </section>
+
+    <!-- Resume Section -->
+    <section class="resume container" id="resume" aria-labelledby="resume-heading">
+      <h2 id="resume-heading" class="projects__heading">Resume</h2>
+      <p>Download my resume for more details on my experience and education.</p>
+      <a class="btn btn--secondary" href="src/Asmaa_Resume.pdf" download>Download Resume</a>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact container" id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading" class="projects__heading">Contact Me</h2>
+      <p>Feel free to reach out for collaborations or just a friendly hello 👋</p>
+      <ul>
+        <li>📧 Email: <a href="mailto:asmaa@example.com">asmaa@example.com</a></li>
+        <li>🌐 LinkedIn: <a href="#">linkedin.com/in/asmaa</a></li>
+        <li>💻 GitHub: <a href="#">github.com/asmaa</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <small>&copy; Asmaa 2025. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

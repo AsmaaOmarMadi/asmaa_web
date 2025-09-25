@@ -1,0 +1,43 @@
+@use '../utils/variables' as vars;
+@use '../utils/mixins' as mix;
+
+.intro {
+  padding: 3.5rem 0;
+  position: relative;
+  overflow: hidden;
+
+  &__bg {
+    position:absolute;
+    inset:0;
+    background: linear-gradient(180deg, rgba(14,165,164,0.06), transparent 30%);
+    pointer-events:none;
+    z-index:0;
+  }
+
+  &__content {
+    display:flex;
+    align-items:center;
+    gap:2rem;
+    position:relative;
+    z-index:1;
+  }
+
+  &__media { flex:0 0 220px; max-width:220px; }
+  &__photo {
+    width:100%;
+    border-radius: 999px;
+    border: 6px solid rgba(255,255,255,0.8);
+    box-shadow: 0 8px 20px rgba(16,24,40,0.08);
+  }
+
+  &__text { flex:1; }
+  &__title { font-size:2rem; margin:0 0 .5rem; }
+  &__blurb { color: vars.$muted; margin-bottom:1rem; line-height:1.5; }
+  &__ctas { display:flex; gap:.75rem; align-items:center; }
+
+  @media (max-width: 767px) {
+    &__content { flex-direction: column; text-align:center; }
+    &__media { max-width:140px; }
+    &__title { font-size:1.5rem; }
+  }
+}

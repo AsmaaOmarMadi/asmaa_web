@@ -1,0 +1,8 @@
+@use '../utils/variables' as vars;
+
+.footer {
+  border-top: 1px solid #f1f1f1;
+  padding: 1.25rem 0;
+  color: vars.$muted;
+  text-align:center;
+}
